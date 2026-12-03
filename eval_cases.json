@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "id": "normal-empty-results",
+      "log_file": "samples/normal.log",
+      "expected": { "failure_line": null, "model_check": null }
+    },
+    {
+      "id": "showcase-success-with-system-messages",
+      "log_file": "samples/showcase-success.log",
+      "expected": { "failure_line": null, "model_check": null }
+    },
+    {
+      "id": "showcase-offline",
+      "log_file": "samples/showcase-offline.log",
+      "expected": { "failure_line": 4, "model_check": null }
+    },
+    {
+      "id": "request-timeout",
+      "log_file": "samples/timeout.log",
+      "expected": { "failure_line": 3, "model_check": "timeout" }
+    },
+    {
+      "id": "response-type-mismatch",
+      "log_file": "samples/decoding.log",
+      "expected": { "failure_line": 3, "model_check": "decoding" }
+    }
+  ]
+}

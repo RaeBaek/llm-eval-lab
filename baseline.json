@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "failure": {
+      "pass": 5,
+      "fail": 0,
+      "skip": 0
+    },
+    "evidence": {
+      "pass": 3,
+      "fail": 0,
+      "skip": 0
+    },
+    "model": {
+      "pass": 2,
+      "fail": 0,
+      "skip": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "normal-empty-results",
+      "checks": {
+        "failure": {
+          "status": "pass",
+          "detail": ""
+        }
+      }
+    },
+    {
+      "id": "showcase-success-with-system-messages",
+      "checks": {
+        "failure": {
+          "status": "pass",
+          "detail": ""
+        }
+      }
+    },
+    {
+      "id": "showcase-offline",
+      "checks": {
+        "failure": {
+          "status": "pass",
+          "detail": ""
+        },
+        "evidence": {
+          "status": "pass",
+          "detail": ""
+        }
+      }
+    },
+    {
+      "id": "request-timeout",
+      "checks": {
+        "failure": {
+          "status": "pass",
+          "detail": ""
+        },
+        "evidence": {
+          "status": "pass",
+          "detail": ""
+        },
+        "model": {
+          "status": "pass",
+          "detail": ""
+        }
+      }
+    },
+    {
+      "id": "response-type-mismatch",
+      "checks": {
+        "failure": {
+          "status": "pass",
+          "detail": ""
+        },
+        "evidence": {
+          "status": "pass",
+          "detail": ""
+        },
+        "model": {
+          "status": "pass",
+          "detail": ""
+        }
+      }
+    }
+  ]
+}
